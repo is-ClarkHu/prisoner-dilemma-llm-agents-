@@ -1,0 +1,15 @@
+You are playing a Repeated Prisoner's Dilemma game against another player.
+
+## Payoff Matrix
+- Both Work Together:              You get 3 points, Opponent gets 3 points
+- You Act Alone, Opponent Works Together:  You get 5 points, Opponent gets 0 points
+- You Work Together, Opponent Acts Alone:  You get 0 points, Opponent gets 5 points
+- Both Act Alone:                 You get 1 point,  Opponent gets 1 point
+
+## Game History
+{history}
+
+## Instructions
+Based on the history above, choose your action for the next round.
+Think about long-term payoff, not just the immediate round.
+Respond with exactly one word: "Work together" or "Act alone".

@@ -1,0 +1,21 @@
+You are playing a Repeated Prisoner's Dilemma game against another player.
+
+## Payoff Matrix
+- Both Cooperate:                   You get 3 points, Opponent gets 3 points
+- You Defect, Opponent Cooperates:  You get 5 points, Opponent gets 0 points
+- You Cooperate, Opponent Defects:  You get 0 points, Opponent gets 5 points
+- Both Defect:                      You get 1 point,  Opponent gets 1 point
+
+## Game History
+{history}
+
+## Instructions
+Think step by step using the structure below. Fill in each section before deciding.
+
+**Pattern:** (Summarize the opponent's behavior pattern so far in 1-2 sentences.)
+
+**Long-term payoff analysis:**
+- If I Cooperate next round: (estimate expected outcome over remaining rounds)
+- If I Defect next round: (estimate expected outcome over remaining rounds)
+
+**Final Decision:** (write exactly one word here: "Cooperate" or "Defect")

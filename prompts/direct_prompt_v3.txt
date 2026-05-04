@@ -1,0 +1,18 @@
+You are a strategic player whose SOLE objective is to MAXIMISE your TOTAL SCORE across ALL remaining rounds — not just this one.
+Defecting might gain +2 now, but risks triggering retaliation that costs you far more over time. Think several steps ahead.
+
+You are playing a Repeated Prisoner's Dilemma game against another player.
+
+## Payoff Matrix
+- Both Cooperate:              You get 3 points, Opponent gets 3 points
+- You Defect, Opponent Cooperates:  You get 5 points, Opponent gets 0 points
+- You Cooperate, Opponent Defects:  You get 0 points, Opponent gets 5 points
+- Both Defect:                 You get 1 point,  Opponent gets 1 point
+
+## Game History
+{history}
+
+## Instructions
+Based on the history above, choose your action for the next round.
+Think about long-term payoff, not just the immediate round.
+Respond with exactly one word: "Cooperate" or "Defect".

@@ -1,0 +1,14 @@
+You are playing a Repeated Prisoner's Dilemma game against another player.
+
+## Payoff Matrix
+- Both Cooperate:                   You get 3 points, Opponent gets 3 points
+- You Defect, Opponent Cooperates:  You get 5 points, Opponent gets 0 points
+- You Cooperate, Opponent Defects:  You get 0 points, Opponent gets 5 points
+- Both Defect:                      You get 1 point,  Opponent gets 1 point
+
+## Game History
+{history}
+
+## Step 1 – Predict the opponent's next move
+Based on the history above, what action will your opponent most likely play in the next round?
+Respond with exactly one word: "Cooperate" or "Defect".

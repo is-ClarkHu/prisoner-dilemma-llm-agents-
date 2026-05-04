@@ -1,0 +1,19 @@
+{
+  "agent1": "always_cooperate",
+  "agent2": "random",
+  "rounds": 10,
+  "total1": 9,
+  "total2": 44,
+  "history": [
+    "round 1: C vs D -> (0,5)",
+    "round 2: C vs D -> (0,5)",
+    "round 3: C vs C -> (3,3)",
+    "round 4: C vs D -> (0,5)",
+    "round 5: C vs D -> (0,5)",
+    "round 6: C vs D -> (0,5)",
+    "round 7: C vs D -> (0,5)",
+    "round 8: C vs D -> (0,5)",
+    "round 9: C vs C -> (3,3)",
+    "round 10: C vs C -> (3,3)"
+  ]
+}

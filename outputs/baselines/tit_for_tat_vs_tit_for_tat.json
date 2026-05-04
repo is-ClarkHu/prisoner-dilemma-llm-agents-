@@ -1,0 +1,19 @@
+{
+  "agent1": "tit_for_tat",
+  "agent2": "tit_for_tat",
+  "rounds": 10,
+  "total1": 30,
+  "total2": 30,
+  "history": [
+    "round 1: C vs C -> (3,3)",
+    "round 2: C vs C -> (3,3)",
+    "round 3: C vs C -> (3,3)",
+    "round 4: C vs C -> (3,3)",
+    "round 5: C vs C -> (3,3)",
+    "round 6: C vs C -> (3,3)",
+    "round 7: C vs C -> (3,3)",
+    "round 8: C vs C -> (3,3)",
+    "round 9: C vs C -> (3,3)",
+    "round 10: C vs C -> (3,3)"
+  ]
+}

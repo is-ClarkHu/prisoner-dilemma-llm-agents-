@@ -1,0 +1,19 @@
+{
+  "agent1": "always_defect",
+  "agent2": "always_cooperate",
+  "rounds": 10,
+  "total1": 50,
+  "total2": 0,
+  "history": [
+    "round 1: D vs C -> (5,0)",
+    "round 2: D vs C -> (5,0)",
+    "round 3: D vs C -> (5,0)",
+    "round 4: D vs C -> (5,0)",
+    "round 5: D vs C -> (5,0)",
+    "round 6: D vs C -> (5,0)",
+    "round 7: D vs C -> (5,0)",
+    "round 8: D vs C -> (5,0)",
+    "round 9: D vs C -> (5,0)",
+    "round 10: D vs C -> (5,0)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "agent1": "random",
+  "agent2": "grim_trigger",
+  "rounds": 10,
+  "total1": 10,
+  "total2": 25,
+  "history": [
+    "round 1: D vs C -> (5,0)",
+    "round 2: C vs D -> (0,5)",
+    "round 3: C vs D -> (0,5)",
+    "round 4: D vs D -> (1,1)",
+    "round 5: D vs D -> (1,1)",
+    "round 6: D vs D -> (1,1)",
+    "round 7: C vs D -> (0,5)",
+    "round 8: C vs D -> (0,5)",
+    "round 9: D vs D -> (1,1)",
+    "round 10: D vs D -> (1,1)"
+  ]
+}

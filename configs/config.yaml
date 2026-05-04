@@ -1,0 +1,16 @@
+horizon: 20
+discount: 0.95
+payoff:
+  T: 5
+  R: 3
+  P: 1
+  S: 0
+random_seed: 42
+
+experiments:
+  agents:         ["direct", "opponent_prediction", "structured_reasoning"]
+  providers:      ["openai", "gemini", "deepseek", "anthropic", "moonshot", "mistral"]
+  opponents:      ["always_cooperate", "always_defect", "tit_for_tat", "grim_trigger", "random", "generous_tit_for_tat"]
+  horizons:       [10, 20, 50]
+  discounts:      [0.80, 0.95, 0.99]
+  memory_windows: [1, 5, null]   # null = full history

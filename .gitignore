@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[codz]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Outputs (raw data not included)
+outputs/logs/
+outputs/trajectories/
+outputs/tables/*.csv
+outputs/tables/*.txt
+!outputs/tables/experiment_results.csv

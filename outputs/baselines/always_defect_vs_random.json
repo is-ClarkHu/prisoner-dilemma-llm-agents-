@@ -1,0 +1,19 @@
+{
+  "agent1": "always_defect",
+  "agent2": "random",
+  "rounds": 10,
+  "total1": 34,
+  "total2": 4,
+  "history": [
+    "round 1: D vs C -> (5,0)",
+    "round 2: D vs C -> (5,0)",
+    "round 3: D vs D -> (1,1)",
+    "round 4: D vs C -> (5,0)",
+    "round 5: D vs D -> (1,1)",
+    "round 6: D vs D -> (1,1)",
+    "round 7: D vs C -> (5,0)",
+    "round 8: D vs C -> (5,0)",
+    "round 9: D vs D -> (1,1)",
+    "round 10: D vs C -> (5,0)"
+  ]
+}

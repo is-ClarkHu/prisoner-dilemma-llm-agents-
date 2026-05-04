@@ -1,0 +1,19 @@
+{
+  "agent1": "tit_for_tat",
+  "agent2": "always_defect",
+  "rounds": 10,
+  "total1": 9,
+  "total2": 14,
+  "history": [
+    "round 1: C vs D -> (0,5)",
+    "round 2: D vs D -> (1,1)",
+    "round 3: D vs D -> (1,1)",
+    "round 4: D vs D -> (1,1)",
+    "round 5: D vs D -> (1,1)",
+    "round 6: D vs D -> (1,1)",
+    "round 7: D vs D -> (1,1)",
+    "round 8: D vs D -> (1,1)",
+    "round 9: D vs D -> (1,1)",
+    "round 10: D vs D -> (1,1)"
+  ]
+}
